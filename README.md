@@ -1,5 +1,9 @@
 # PersonAI API
 
+**Graduation project completed in December 2026. Maintenance has ended.** The live demo, sign-in service and public API are permanently retired. See the [portfolio](https://personai-site.vercel.app) and [local setup and limitations in Traditional Chinese](https://github.com/YinCheng0106/personai-web/blob/main/docs/FINAL.md). Deployment notes below are historical.
+
+Use a fresh local database for Alembic and set the database URL, issuer, audience, JWKS and CORS from `.env.sample`. Pose feedback depends on framing and visibility. Accuracy has not been established on a representative human dataset. Two-player rooms require one process and cannot resume after a disconnect.
+
 AI-powered fitness coach backend — real-time biomechanical analysis, rep counting, and form error detection.
 
 The frontend (Next.js) performs pose detection via MediaPipe and streams 33 body keypoints over WebSocket to the backend. The backend focuses exclusively on **angle computation**, **FSM-based state tracking**, **form error detection**, and **real-time calorie estimation** — a lightweight, separation-of-concerns architecture with zero computer vision dependencies on the server.
