@@ -1,0 +1,17 @@
+{
+  "accounts": {
+    "primary": {
+      "email": "demo.athlete@example.test",
+      "jwt_subject": null,
+      "name": "Demo Athlete",
+      "user_id": null
+    },
+    "secondary": {
+      "email": "demo.rival@example.test",
+      "jwt_subject": null,
+      "name": "Demo Rival",
+      "user_id": null
+    }
+  },
+  "dataset_version": "personai-synthetic-demo-v1"
+}

@@ -44,6 +44,8 @@ dependencies = [
 ]
 
 [tool.hatch.envs.default.scripts]
+demo-fixtures = "python scripts/demo_dataset.py {args}"
+test-demo-fixtures = "python -m unittest discover -s scripts/tests -v"
 format = "ruff format {args:src tests}"
 lint = "ruff check {args:src tests}"
 test = "pytest {args:tests}"

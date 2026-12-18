@@ -1,0 +1,577 @@
+{
+  "auxiliary_sha256": {
+    "mapping.NOT_BOUND.json": "543bd78bc4cb0f7c487e27c1d81e739e8f96592469ff4275d51da37973876c8e",
+    "target.REQUIRED_NOT_VERIFIED.json": "afa908c899663b6d1dcb56994c0980b7850499e97caad3c2208913dc4a7130de"
+  },
+  "dataset_version": "personai-synthetic-demo-v1",
+  "execution": {
+    "accounts_created": false,
+    "database_connected": false,
+    "records_written": 0,
+    "seed_enabled": false
+  },
+  "fixture_sha256": "9514ee911629e9a202c099516ecaef40e9a8bd8439e010db05ca5142992f5005",
+  "label": "SYNTHETIC DEMO DATA — fictional, not camera or clinical measurements",
+  "reference_date": "2026-11-05",
+  "row_count": 104,
+  "seed": 20261105,
+  "source_sha256": {
+    "api/alembic/versions/0001_create_application_tables.py": "593b51eddea91a9600755484aea012e7df5105e428b5c0081ce95c48d97a93e1",
+    "api/alembic/versions/0002_protect_public_tables.py": "b0f57e71ce3e53065cda4c97790579713f4c708ae6228c71f6af021806cd889f",
+    "api/alembic/versions/0003_create_body_profile_architecture.py": "a5a624cbfeb715459ff0b1e49ac7f5cafbe42269b9772cd9b42c0e0f73a87149",
+    "api/alembic/versions/0004_make_workout_calories_nullable.py": "808ced57d4720647a51dc574b09e3f5269cbf355cd7f0c722316c4c8e9f9efbe",
+    "api/scripts/demo_dataset.py": "9bf9f8dbf9058ec8974aa6037491f272376c2922b9bf53a9c5c74069cd3a9755",
+    "api/src/personai_api/auth.py": "11cdb7a787f1489894a64babbd219e29b52fddf0be64e42d224407f57e42a245",
+    "api/src/personai_api/db_models.py": "6ed363419b709dc512a93975c6e6bb288b0d587198843f946c423b103e9a06d4",
+    "api/src/personai_api/models/body_profile_schema.py": "dc7031a37711600a0a3d25379f070793bd0e13d0fde03ceb2b9159f8e302e708",
+    "api/src/personai_api/models/inbody_schema.py": "5b5e27112aff67f81edc6de4ccfcd8b564009808abd14eeab202600ac78f0f3e",
+    "api/src/personai_api/models/workout_schema.py": "2cfff4c31874526a021a031dfe74da84078e20e87116fcd0127432863deb8a9c",
+    "api/src/personai_api/routers/body_profile.py": "1dd2616a8b0122d9a96017a2b7f5bd277737109838c6012c83f42f24954f4b87",
+    "api/src/personai_api/routers/inbody.py": "2c4edb730cd39eac93bbb475ee9005e5cbaacd4f48f4f5d74e7c20b280ffe9f8",
+    "api/src/personai_api/routers/pk.py": "82f6e7168729d4bda74453ac3255cd5ca3764666172899a49638b393f7c44e8d",
+    "api/src/personai_api/routers/workout.py": "227c8ee6418f01290b55b5c031818222ce93cd9ea4cc768ae10e0b8aeca4c11f",
+    "api/src/personai_api/services/inbody.py": "76b3eb7dda23637e1d967caed3deb14c4e62999586f6f4b30f2ea257d572141b",
+    "web/config/database/demo-local/20-better-auth.generated.NOT_APPROVED.sql": "49d89b5e28296f096f7f770e6b62cf5c824cc89badfd523943e741d7ab8a790c",
+    "web/config/database/demo-local/contract.json": "018e64f625c57cfb397ade7e0390de96cb7f9697771ce367bc64a9921f1967ff",
+    "web/src/app/history/page.tsx": "9def8e1715162c1e6a9f4cb3d9ecdeb47539eae1da808d13a6e2fd3a99f07587",
+    "web/src/app/page.tsx": "d586de7dc0505e0e84daa4614a471fe16fa24209569f6cc9a109e6b6fc60cf9a",
+    "web/src/app/register/page.tsx": "9d96eb3cd0105565e4df0a9c773c30d088dc4f0283f1548d48c726bee81b3cfa",
+    "web/src/lib/auth-client.ts": "e686afb53f6c9f475409ab25aed032018b298b69664dc4f3b2e36c857c30e436",
+    "web/src/lib/auth.ts": "bea6ded24019b9850ca7c916b24a3ce091b1014c1b3cdd0e8ad7f7af111dc3a9",
+    "web/src/lib/calorie-coverage.ts": "2baa0164178f6f2aa9ba2f70945296b82ae96c95ddd5176565a7cce1d4f1a79b"
+  },
+  "statistics": {
+    "primary": {
+      "active_duration_min": 112.03,
+      "daily": [
+        {
+          "calorie_workout_count": 2,
+          "date": "2026-09-11",
+          "total_calories": 11.1,
+          "total_duration_min": 2.5,
+          "total_reps": 28,
+          "workout_count": 2
+        },
+        {
+          "calorie_workout_count": 2,
+          "date": "2026-09-13",
+          "total_calories": 15.0,
+          "total_duration_min": 3.4,
+          "total_reps": 38,
+          "workout_count": 2
+        },
+        {
+          "calorie_workout_count": 2,
+          "date": "2026-09-15",
+          "total_calories": 19.6,
+          "total_duration_min": 4.4,
+          "total_reps": 51,
+          "workout_count": 2
+        },
+        {
+          "calorie_workout_count": 2,
+          "date": "2026-09-17",
+          "total_calories": 15.4,
+          "total_duration_min": 3.4,
+          "total_reps": 39,
+          "workout_count": 2
+        },
+        {
+          "calorie_workout_count": 2,
+          "date": "2026-09-18",
+          "total_calories": 13.2,
+          "total_duration_min": 2.1,
+          "total_reps": 36,
+          "workout_count": 2
+        },
+        {
+          "calorie_workout_count": 2,
+          "date": "2026-09-20",
+          "total_calories": 17.7,
+          "total_duration_min": 3.1,
+          "total_reps": 42,
+          "workout_count": 2
+        },
+        {
+          "calorie_workout_count": 2,
+          "date": "2026-09-22",
+          "total_calories": 11.2,
+          "total_duration_min": 2.0,
+          "total_reps": 30,
+          "workout_count": 2
+        },
+        {
+          "calorie_workout_count": 2,
+          "date": "2026-09-24",
+          "total_calories": 13.7,
+          "total_duration_min": 2.2,
+          "total_reps": 33,
+          "workout_count": 2
+        },
+        {
+          "calorie_workout_count": 2,
+          "date": "2026-09-25",
+          "total_calories": 18.4,
+          "total_duration_min": 3.6,
+          "total_reps": 48,
+          "workout_count": 2
+        },
+        {
+          "calorie_workout_count": 2,
+          "date": "2026-09-27",
+          "total_calories": 19.9,
+          "total_duration_min": 3.6,
+          "total_reps": 51,
+          "workout_count": 2
+        },
+        {
+          "calorie_workout_count": 2,
+          "date": "2026-09-29",
+          "total_calories": 27.1,
+          "total_duration_min": 4.3,
+          "total_reps": 60,
+          "workout_count": 2
+        },
+        {
+          "calorie_workout_count": 2,
+          "date": "2026-10-01",
+          "total_calories": 14.0,
+          "total_duration_min": 2.2,
+          "total_reps": 38,
+          "workout_count": 2
+        },
+        {
+          "calorie_workout_count": 2,
+          "date": "2026-10-02",
+          "total_calories": 13.4,
+          "total_duration_min": 2.1,
+          "total_reps": 38,
+          "workout_count": 2
+        },
+        {
+          "calorie_workout_count": 2,
+          "date": "2026-10-04",
+          "total_calories": 18.7,
+          "total_duration_min": 3.0,
+          "total_reps": 44,
+          "workout_count": 2
+        },
+        {
+          "calorie_workout_count": 2,
+          "date": "2026-10-06",
+          "total_calories": 14.0,
+          "total_duration_min": 2.2,
+          "total_reps": 42,
+          "workout_count": 2
+        },
+        {
+          "calorie_workout_count": 2,
+          "date": "2026-10-08",
+          "total_calories": 17.3,
+          "total_duration_min": 3.3,
+          "total_reps": 43,
+          "workout_count": 2
+        },
+        {
+          "calorie_workout_count": 2,
+          "date": "2026-10-09",
+          "total_calories": 17.2,
+          "total_duration_min": 2.8,
+          "total_reps": 48,
+          "workout_count": 2
+        },
+        {
+          "calorie_workout_count": 2,
+          "date": "2026-10-11",
+          "total_calories": 17.9,
+          "total_duration_min": 3.7,
+          "total_reps": 44,
+          "workout_count": 2
+        },
+        {
+          "calorie_workout_count": 2,
+          "date": "2026-10-13",
+          "total_calories": 15.4,
+          "total_duration_min": 3.0,
+          "total_reps": 38,
+          "workout_count": 2
+        },
+        {
+          "calorie_workout_count": 2,
+          "date": "2026-10-15",
+          "total_calories": 27.5,
+          "total_duration_min": 5.4,
+          "total_reps": 66,
+          "workout_count": 2
+        },
+        {
+          "calorie_workout_count": 2,
+          "date": "2026-10-16",
+          "total_calories": 31.1,
+          "total_duration_min": 4.9,
+          "total_reps": 66,
+          "workout_count": 2
+        },
+        {
+          "calorie_workout_count": 2,
+          "date": "2026-10-18",
+          "total_calories": 19.5,
+          "total_duration_min": 3.8,
+          "total_reps": 46,
+          "workout_count": 2
+        },
+        {
+          "calorie_workout_count": 2,
+          "date": "2026-10-20",
+          "total_calories": 24.0,
+          "total_duration_min": 3.8,
+          "total_reps": 69,
+          "workout_count": 2
+        },
+        {
+          "calorie_workout_count": 2,
+          "date": "2026-10-22",
+          "total_calories": 20.0,
+          "total_duration_min": 3.2,
+          "total_reps": 51,
+          "workout_count": 2
+        },
+        {
+          "calorie_workout_count": 2,
+          "date": "2026-10-23",
+          "total_calories": 27.6,
+          "total_duration_min": 5.6,
+          "total_reps": 75,
+          "workout_count": 2
+        },
+        {
+          "calorie_workout_count": 2,
+          "date": "2026-10-25",
+          "total_calories": 25.7,
+          "total_duration_min": 4.1,
+          "total_reps": 63,
+          "workout_count": 2
+        },
+        {
+          "calorie_workout_count": 2,
+          "date": "2026-10-27",
+          "total_calories": 24.4,
+          "total_duration_min": 5.0,
+          "total_reps": 57,
+          "workout_count": 2
+        },
+        {
+          "calorie_workout_count": 2,
+          "date": "2026-10-29",
+          "total_calories": 14.8,
+          "total_duration_min": 2.8,
+          "total_reps": 38,
+          "workout_count": 2
+        },
+        {
+          "calorie_workout_count": 2,
+          "date": "2026-10-30",
+          "total_calories": 21.5,
+          "total_duration_min": 3.5,
+          "total_reps": 56,
+          "workout_count": 2
+        },
+        {
+          "calorie_workout_count": 2,
+          "date": "2026-11-01",
+          "total_calories": 19.7,
+          "total_duration_min": 3.2,
+          "total_reps": 54,
+          "workout_count": 2
+        },
+        {
+          "calorie_workout_count": 2,
+          "date": "2026-11-03",
+          "total_calories": 28.1,
+          "total_duration_min": 4.5,
+          "total_reps": 62,
+          "workout_count": 2
+        },
+        {
+          "calorie_workout_count": 2,
+          "date": "2026-11-05",
+          "total_calories": 24.4,
+          "total_duration_min": 5.1,
+          "total_reps": 60,
+          "workout_count": 2
+        }
+      ],
+      "estimated_calories_kcal": 618.5,
+      "exercise_summary": [
+        {
+          "avg_form_score": 94.6,
+          "avg_reps_per_set": 6.7,
+          "calorie_session_count": 32,
+          "error_rate": 0.055,
+          "exercise_type": "pushup",
+          "session_count": 32,
+          "total_calories": 234.4,
+          "total_duration_min": 38.1,
+          "total_reps": 549,
+          "total_sets": 82
+        },
+        {
+          "avg_form_score": 95.0,
+          "avg_reps_per_set": 11.7,
+          "calorie_session_count": 32,
+          "error_rate": 0.05,
+          "exercise_type": "squat",
+          "session_count": 32,
+          "total_calories": 384.1,
+          "total_duration_min": 74.0,
+          "total_reps": 1005,
+          "total_sets": 86
+        }
+      ],
+      "inbody_history_snapshots": 4,
+      "rest_days_in_56_day_window": 24,
+      "rows_by_table": {
+        "body_measurements": 8,
+        "body_profiles": 1,
+        "inbody_profiles": 1,
+        "workout_records": 64
+      },
+      "total_reps": 1554,
+      "total_sets": 168,
+      "training_days": 32,
+      "weekly": [
+        {
+          "reps": 156,
+          "start": "2026-09-11",
+          "training_days": 4
+        },
+        {
+          "reps": 141,
+          "start": "2026-09-18",
+          "training_days": 4
+        },
+        {
+          "reps": 197,
+          "start": "2026-09-25",
+          "training_days": 4
+        },
+        {
+          "reps": 167,
+          "start": "2026-10-02",
+          "training_days": 4
+        },
+        {
+          "reps": 196,
+          "start": "2026-10-09",
+          "training_days": 4
+        },
+        {
+          "reps": 232,
+          "start": "2026-10-16",
+          "training_days": 4
+        },
+        {
+          "reps": 233,
+          "start": "2026-10-23",
+          "training_days": 4
+        },
+        {
+          "reps": 232,
+          "start": "2026-10-30",
+          "training_days": 4
+        }
+      ],
+      "weight_kg": {
+        "end": 72.2,
+        "start": 73.4
+      }
+    },
+    "secondary": {
+      "active_duration_min": 37.66,
+      "daily": [
+        {
+          "calorie_workout_count": 2,
+          "date": "2026-10-10",
+          "total_calories": 16.0,
+          "total_duration_min": 4.0,
+          "total_reps": 45,
+          "workout_count": 2
+        },
+        {
+          "calorie_workout_count": 2,
+          "date": "2026-10-12",
+          "total_calories": 11.4,
+          "total_duration_min": 2.9,
+          "total_reps": 33,
+          "workout_count": 2
+        },
+        {
+          "calorie_workout_count": 2,
+          "date": "2026-10-15",
+          "total_calories": 13.3,
+          "total_duration_min": 3.4,
+          "total_reps": 39,
+          "workout_count": 2
+        },
+        {
+          "calorie_workout_count": 2,
+          "date": "2026-10-17",
+          "total_calories": 14.5,
+          "total_duration_min": 2.6,
+          "total_reps": 39,
+          "workout_count": 2
+        },
+        {
+          "calorie_workout_count": 2,
+          "date": "2026-10-19",
+          "total_calories": 17.2,
+          "total_duration_min": 3.0,
+          "total_reps": 39,
+          "workout_count": 2
+        },
+        {
+          "calorie_workout_count": 2,
+          "date": "2026-10-22",
+          "total_calories": 11.2,
+          "total_duration_min": 2.0,
+          "total_reps": 34,
+          "workout_count": 2
+        },
+        {
+          "calorie_workout_count": 2,
+          "date": "2026-10-24",
+          "total_calories": 19.7,
+          "total_duration_min": 3.5,
+          "total_reps": 57,
+          "workout_count": 2
+        },
+        {
+          "calorie_workout_count": 2,
+          "date": "2026-10-26",
+          "total_calories": 14.6,
+          "total_duration_min": 3.7,
+          "total_reps": 41,
+          "workout_count": 2
+        },
+        {
+          "calorie_workout_count": 2,
+          "date": "2026-10-29",
+          "total_calories": 17.9,
+          "total_duration_min": 3.2,
+          "total_reps": 49,
+          "workout_count": 2
+        },
+        {
+          "calorie_workout_count": 2,
+          "date": "2026-10-31",
+          "total_calories": 17.9,
+          "total_duration_min": 3.2,
+          "total_reps": 48,
+          "workout_count": 2
+        },
+        {
+          "calorie_workout_count": 2,
+          "date": "2026-11-02",
+          "total_calories": 16.6,
+          "total_duration_min": 3.0,
+          "total_reps": 48,
+          "workout_count": 2
+        },
+        {
+          "calorie_workout_count": 2,
+          "date": "2026-11-05",
+          "total_calories": 17.8,
+          "total_duration_min": 3.2,
+          "total_reps": 52,
+          "workout_count": 2
+        }
+      ],
+      "estimated_calories_kcal": 188.1,
+      "exercise_summary": [
+        {
+          "avg_form_score": 95.4,
+          "avg_reps_per_set": 5.6,
+          "calorie_session_count": 12,
+          "error_rate": 0.049,
+          "exercise_type": "pushup",
+          "session_count": 12,
+          "total_calories": 68.3,
+          "total_duration_min": 12.9,
+          "total_reps": 185,
+          "total_sets": 33
+        },
+        {
+          "avg_form_score": 97.6,
+          "avg_reps_per_set": 10.0,
+          "calorie_session_count": 12,
+          "error_rate": 0.024,
+          "exercise_type": "squat",
+          "session_count": 12,
+          "total_calories": 119.8,
+          "total_duration_min": 24.8,
+          "total_reps": 339,
+          "total_sets": 34
+        }
+      ],
+      "inbody_history_snapshots": 2,
+      "rest_days_in_56_day_window": 44,
+      "rows_by_table": {
+        "body_measurements": 4,
+        "body_profiles": 1,
+        "inbody_profiles": 1,
+        "workout_records": 24
+      },
+      "total_reps": 524,
+      "total_sets": 67,
+      "training_days": 12,
+      "weekly": [
+        {
+          "reps": 0,
+          "start": "2026-09-11",
+          "training_days": 0
+        },
+        {
+          "reps": 0,
+          "start": "2026-09-18",
+          "training_days": 0
+        },
+        {
+          "reps": 0,
+          "start": "2026-09-25",
+          "training_days": 0
+        },
+        {
+          "reps": 0,
+          "start": "2026-10-02",
+          "training_days": 0
+        },
+        {
+          "reps": 117,
+          "start": "2026-10-09",
+          "training_days": 3
+        },
+        {
+          "reps": 112,
+          "start": "2026-10-16",
+          "training_days": 3
+        },
+        {
+          "reps": 147,
+          "start": "2026-10-23",
+          "training_days": 3
+        },
+        {
+          "reps": 148,
+          "start": "2026-10-30",
+          "training_days": 3
+        }
+      ],
+      "weight_kg": {
+        "end": 65.0,
+        "start": 65.5
+      }
+    }
+  },
+  "synthetic": true,
+  "timezone": "Asia/Taipei"
+}

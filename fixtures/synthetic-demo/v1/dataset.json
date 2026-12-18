@@ -1,0 +1,1787 @@
+{
+  "accounts": {
+    "primary": {
+      "email": "demo.athlete@example.test",
+      "name": "Demo Athlete"
+    },
+    "secondary": {
+      "email": "demo.rival@example.test",
+      "name": "Demo Rival"
+    }
+  },
+  "dataset_version": "personai-synthetic-demo-v1",
+  "label": "SYNTHETIC DEMO DATA — fictional, not camera or clinical measurements",
+  "reference_date": "2026-11-05",
+  "rows": [
+    {
+      "owner_ref": "primary",
+      "table": "body_measurements",
+      "values": {
+        "body_fat_mass_kg": 16.4,
+        "body_fat_pct": 22.4,
+        "created_at": "2026-09-11T12:05:00+08:00",
+        "height_cm": 175.0,
+        "id": "449e31f7-72ad-5497-9d2d-afdd35bec940",
+        "legacy_age": 24,
+        "legacy_gender": "male",
+        "measured_at": "2026-09-11T12:00:00+08:00",
+        "skeletal_muscle_mass_kg": 31.1,
+        "source": "inbody",
+        "source_label": "Synthetic demo InBody",
+        "total_body_water_kg": 41.6,
+        "updated_at": "2026-09-11T12:05:00+08:00",
+        "visceral_fat_level": 7,
+        "weight_kg": 73.4
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "body_measurements",
+      "values": {
+        "body_fat_mass_kg": 16.2,
+        "body_fat_pct": 22.1,
+        "created_at": "2026-09-18T12:05:00+08:00",
+        "height_cm": 175.0,
+        "id": "f444aafb-0feb-55e2-b45d-e078b02b928a",
+        "legacy_age": null,
+        "legacy_gender": null,
+        "measured_at": "2026-09-18T12:00:00+08:00",
+        "skeletal_muscle_mass_kg": 31.3,
+        "source": "manual",
+        "source_label": "Synthetic demo manual",
+        "total_body_water_kg": 41.6,
+        "updated_at": "2026-09-18T12:05:00+08:00",
+        "visceral_fat_level": 7,
+        "weight_kg": 73.1
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "body_measurements",
+      "values": {
+        "body_fat_mass_kg": 16.3,
+        "body_fat_pct": 22.2,
+        "created_at": "2026-09-25T12:05:00+08:00",
+        "height_cm": 175.0,
+        "id": "0ecfc995-0bd0-5d7f-8987-b502049428e8",
+        "legacy_age": 24,
+        "legacy_gender": "male",
+        "measured_at": "2026-09-25T12:00:00+08:00",
+        "skeletal_muscle_mass_kg": 31.2,
+        "source": "inbody",
+        "source_label": "Synthetic demo InBody",
+        "total_body_water_kg": 41.6,
+        "updated_at": "2026-09-25T12:05:00+08:00",
+        "visceral_fat_level": 7,
+        "weight_kg": 73.3
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "body_measurements",
+      "values": {
+        "body_fat_mass_kg": 15.9,
+        "body_fat_pct": 21.9,
+        "created_at": "2026-10-02T12:05:00+08:00",
+        "height_cm": 175.0,
+        "id": "b7dddeb9-fd18-547f-beab-be86992edc10",
+        "legacy_age": null,
+        "legacy_gender": null,
+        "measured_at": "2026-10-02T12:00:00+08:00",
+        "skeletal_muscle_mass_kg": 31.4,
+        "source": "manual",
+        "source_label": "Synthetic demo manual",
+        "total_body_water_kg": 41.5,
+        "updated_at": "2026-10-02T12:05:00+08:00",
+        "visceral_fat_level": 7,
+        "weight_kg": 72.8
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "body_measurements",
+      "values": {
+        "body_fat_mass_kg": 15.7,
+        "body_fat_pct": 21.6,
+        "created_at": "2026-10-09T12:05:00+08:00",
+        "height_cm": 175.0,
+        "id": "676ec57c-1c57-5bf0-ac35-d71bea3f3ae1",
+        "legacy_age": 24,
+        "legacy_gender": "male",
+        "measured_at": "2026-10-09T12:00:00+08:00",
+        "skeletal_muscle_mass_kg": 31.3,
+        "source": "inbody",
+        "source_label": "Synthetic demo InBody",
+        "total_body_water_kg": 41.6,
+        "updated_at": "2026-10-09T12:05:00+08:00",
+        "visceral_fat_level": 7,
+        "weight_kg": 72.6
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "body_measurements",
+      "values": {
+        "body_fat_mass_kg": 15.8,
+        "body_fat_pct": 21.7,
+        "created_at": "2026-10-16T12:05:00+08:00",
+        "height_cm": 175.0,
+        "id": "0129a44c-77bb-5e7a-9c4d-b7ae3103a9f2",
+        "legacy_age": null,
+        "legacy_gender": null,
+        "measured_at": "2026-10-16T12:00:00+08:00",
+        "skeletal_muscle_mass_kg": 31.4,
+        "source": "manual",
+        "source_label": "Synthetic demo manual",
+        "total_body_water_kg": 41.6,
+        "updated_at": "2026-10-16T12:05:00+08:00",
+        "visceral_fat_level": 7,
+        "weight_kg": 72.7
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "body_measurements",
+      "values": {
+        "body_fat_mass_kg": 15.4,
+        "body_fat_pct": 21.3,
+        "created_at": "2026-10-23T12:05:00+08:00",
+        "height_cm": 175.0,
+        "id": "a0204cbd-c31d-5fde-b41d-be858db34906",
+        "legacy_age": null,
+        "legacy_gender": null,
+        "measured_at": "2026-10-23T12:00:00+08:00",
+        "skeletal_muscle_mass_kg": 31.4,
+        "source": "manual",
+        "source_label": "Synthetic demo manual",
+        "total_body_water_kg": 41.5,
+        "updated_at": "2026-10-23T12:05:00+08:00",
+        "visceral_fat_level": 7,
+        "weight_kg": 72.3
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "body_measurements",
+      "values": {
+        "body_fat_mass_kg": 15.2,
+        "body_fat_pct": 21.1,
+        "created_at": "2026-11-05T12:05:00+08:00",
+        "height_cm": 175.0,
+        "id": "5487fa11-047f-5e00-9159-8fff834090b3",
+        "legacy_age": 24,
+        "legacy_gender": "male",
+        "measured_at": "2026-11-05T12:00:00+08:00",
+        "skeletal_muscle_mass_kg": 31.6,
+        "source": "inbody",
+        "source_label": "Synthetic demo InBody",
+        "total_body_water_kg": 41.6,
+        "updated_at": "2026-11-05T12:05:00+08:00",
+        "visceral_fat_level": 7,
+        "weight_kg": 72.2
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "body_profiles",
+      "values": {
+        "height_cm": 175.0,
+        "updated_at": "2026-11-05T12:05:00+08:00",
+        "weight_kg": 72.2
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "inbody_profiles",
+      "values": {
+        "age": 24,
+        "body_fat_mass_kg": 15.2,
+        "body_fat_pct": 21.1,
+        "gender": "male",
+        "height_cm": 175.0,
+        "measured_at": "2026-11-05T12:00:00+08:00",
+        "skeletal_muscle_mass_kg": 31.6,
+        "total_body_water_kg": 41.6,
+        "visceral_fat_level": 7,
+        "weight_kg": 72.2
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "light",
+        "calories_burned": 8.6,
+        "duration_sec": 120.2,
+        "errors_count": 1,
+        "exercise_type": "squat",
+        "id": "cff40b55-d097-5044-aa53-5ab420a9dc4c",
+        "reps": 22,
+        "sets": 2,
+        "timestamp": "2026-09-11T13:11:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "light",
+        "calories_burned": 2.5,
+        "duration_sec": 31.7,
+        "errors_count": 1,
+        "exercise_type": "pushup",
+        "id": "c2ea3e6d-0895-5345-8d49-58cd86e407a5",
+        "reps": 6,
+        "sets": 2,
+        "timestamp": "2026-09-11T13:30:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "light",
+        "calories_burned": 9.2,
+        "duration_sec": 129.3,
+        "errors_count": 0,
+        "exercise_type": "squat",
+        "id": "3b37dc4a-da6c-5770-a811-09c407aaf810",
+        "reps": 24,
+        "sets": 3,
+        "timestamp": "2026-09-13T13:13:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "light",
+        "calories_burned": 5.8,
+        "duration_sec": 74.6,
+        "errors_count": 1,
+        "exercise_type": "pushup",
+        "id": "875fe0cf-6b61-535d-8e8e-cbe89bbae50b",
+        "reps": 14,
+        "sets": 2,
+        "timestamp": "2026-09-13T13:32:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "light",
+        "calories_burned": 12.1,
+        "duration_sec": 169.2,
+        "errors_count": 3,
+        "exercise_type": "squat",
+        "id": "1be041b9-404c-57ac-b6dc-520acb79cb09",
+        "reps": 33,
+        "sets": 3,
+        "timestamp": "2026-09-15T13:10:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "light",
+        "calories_burned": 7.5,
+        "duration_sec": 96.5,
+        "errors_count": 1,
+        "exercise_type": "pushup",
+        "id": "a6847cef-559d-561b-9bbf-5093ef6c1e6b",
+        "reps": 18,
+        "sets": 3,
+        "timestamp": "2026-09-15T13:34:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "light",
+        "calories_burned": 6.6,
+        "duration_sec": 93.0,
+        "errors_count": 0,
+        "exercise_type": "squat",
+        "id": "c8aa8fd9-5910-5268-bf3f-8b489fb01493",
+        "reps": 18,
+        "sets": 2,
+        "timestamp": "2026-09-17T13:10:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "light",
+        "calories_burned": 8.8,
+        "duration_sec": 113.5,
+        "errors_count": 0,
+        "exercise_type": "pushup",
+        "id": "91240b8b-45d9-5082-9875-eb6e0b5b111e",
+        "reps": 21,
+        "sets": 3,
+        "timestamp": "2026-09-17T13:31:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "moderate",
+        "calories_burned": 8.6,
+        "duration_sec": 84.8,
+        "errors_count": 1,
+        "exercise_type": "squat",
+        "id": "ab974f28-574c-5c38-94f2-4f521ac4c392",
+        "reps": 24,
+        "sets": 3,
+        "timestamp": "2026-09-18T13:10:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "moderate",
+        "calories_burned": 4.6,
+        "duration_sec": 41.4,
+        "errors_count": 1,
+        "exercise_type": "pushup",
+        "id": "41108866-8663-5f99-b054-fe1155c2432f",
+        "reps": 12,
+        "sets": 2,
+        "timestamp": "2026-09-18T13:32:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "moderate",
+        "calories_burned": 12.7,
+        "duration_sec": 124.6,
+        "errors_count": 0,
+        "exercise_type": "squat",
+        "id": "16729db3-7101-5698-8e18-b440b65903e9",
+        "reps": 30,
+        "sets": 3,
+        "timestamp": "2026-09-20T13:14:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "light",
+        "calories_burned": 5.0,
+        "duration_sec": 64.3,
+        "errors_count": 0,
+        "exercise_type": "pushup",
+        "id": "c2fca909-d5fe-59a5-97e7-7aa8d8cb1520",
+        "reps": 12,
+        "sets": 3,
+        "timestamp": "2026-09-20T13:31:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "moderate",
+        "calories_burned": 8.7,
+        "duration_sec": 85.9,
+        "errors_count": 1,
+        "exercise_type": "squat",
+        "id": "4f4752da-48a0-5bd5-acdf-7658be5f47c7",
+        "reps": 24,
+        "sets": 2,
+        "timestamp": "2026-09-22T13:12:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "light",
+        "calories_burned": 2.5,
+        "duration_sec": 31.8,
+        "errors_count": 0,
+        "exercise_type": "pushup",
+        "id": "efc04238-8e0a-5dd5-94b0-c08c0f60fbd9",
+        "reps": 6,
+        "sets": 2,
+        "timestamp": "2026-09-22T13:30:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "moderate",
+        "calories_burned": 9.5,
+        "duration_sec": 93.3,
+        "errors_count": 2,
+        "exercise_type": "squat",
+        "id": "7ca4e5b4-f335-57ec-b9f4-6f36dd1e99bb",
+        "reps": 24,
+        "sets": 3,
+        "timestamp": "2026-09-24T13:14:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "moderate",
+        "calories_burned": 4.2,
+        "duration_sec": 37.8,
+        "errors_count": 1,
+        "exercise_type": "pushup",
+        "id": "bccfac23-6f32-5218-acfd-908979371f74",
+        "reps": 9,
+        "sets": 3,
+        "timestamp": "2026-09-24T13:33:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "light",
+        "calories_burned": 10.0,
+        "duration_sec": 139.8,
+        "errors_count": 2,
+        "exercise_type": "squat",
+        "id": "40bba580-024d-5a4d-a3fc-d9620bdc3d5c",
+        "reps": 27,
+        "sets": 3,
+        "timestamp": "2026-09-25T13:11:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "moderate",
+        "calories_burned": 8.4,
+        "duration_sec": 74.8,
+        "errors_count": 2,
+        "exercise_type": "pushup",
+        "id": "f128cfbd-2587-5013-a9af-957650f64f5a",
+        "reps": 21,
+        "sets": 3,
+        "timestamp": "2026-09-25T13:32:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "moderate",
+        "calories_burned": 12.8,
+        "duration_sec": 126.0,
+        "errors_count": 3,
+        "exercise_type": "squat",
+        "id": "ef75b99d-b6a6-57e8-8a5e-e71226473309",
+        "reps": 33,
+        "sets": 3,
+        "timestamp": "2026-09-27T13:11:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "light",
+        "calories_burned": 7.1,
+        "duration_sec": 92.2,
+        "errors_count": 2,
+        "exercise_type": "pushup",
+        "id": "e95b76f0-d6e3-5f9e-9d25-ed03574ba78e",
+        "reps": 18,
+        "sets": 3,
+        "timestamp": "2026-09-27T13:31:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "moderate",
+        "calories_burned": 16.0,
+        "duration_sec": 156.7,
+        "errors_count": 2,
+        "exercise_type": "squat",
+        "id": "4cab0fb2-e3cd-5233-b731-fc9236bf9a88",
+        "reps": 39,
+        "sets": 3,
+        "timestamp": "2026-09-29T13:14:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "moderate",
+        "calories_burned": 11.1,
+        "duration_sec": 99.1,
+        "errors_count": 1,
+        "exercise_type": "pushup",
+        "id": "0a3c4b83-ae18-5e46-b3f6-76cd52d2ec4f",
+        "reps": 21,
+        "sets": 3,
+        "timestamp": "2026-09-29T13:32:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "moderate",
+        "calories_burned": 7.5,
+        "duration_sec": 73.2,
+        "errors_count": 2,
+        "exercise_type": "squat",
+        "id": "c27708e5-c7b7-5024-8a8b-483caad4bc48",
+        "reps": 20,
+        "sets": 2,
+        "timestamp": "2026-10-01T13:14:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "moderate",
+        "calories_burned": 6.5,
+        "duration_sec": 58.4,
+        "errors_count": 1,
+        "exercise_type": "pushup",
+        "id": "1754cba3-e3cd-54ec-a758-fdf3a3968237",
+        "reps": 18,
+        "sets": 3,
+        "timestamp": "2026-10-01T13:34:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "moderate",
+        "calories_burned": 7.5,
+        "duration_sec": 74.0,
+        "errors_count": 2,
+        "exercise_type": "squat",
+        "id": "e323155a-b798-59b6-9e45-9af299fbbf42",
+        "reps": 22,
+        "sets": 2,
+        "timestamp": "2026-10-02T13:10:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "moderate",
+        "calories_burned": 5.9,
+        "duration_sec": 53.2,
+        "errors_count": 0,
+        "exercise_type": "pushup",
+        "id": "894f67f8-823a-5798-b970-2d5fe6b4320c",
+        "reps": 16,
+        "sets": 2,
+        "timestamp": "2026-10-02T13:33:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "moderate",
+        "calories_burned": 11.7,
+        "duration_sec": 116.0,
+        "errors_count": 1,
+        "exercise_type": "squat",
+        "id": "2b289942-b3f5-5298-987e-79e4cc7346c9",
+        "reps": 26,
+        "sets": 2,
+        "timestamp": "2026-10-04T13:12:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "moderate",
+        "calories_burned": 7.0,
+        "duration_sec": 62.5,
+        "errors_count": 1,
+        "exercise_type": "pushup",
+        "id": "30423ecd-0b9a-5ad8-883a-dd7624a753ae",
+        "reps": 18,
+        "sets": 3,
+        "timestamp": "2026-10-04T13:33:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "moderate",
+        "calories_burned": 8.8,
+        "duration_sec": 87.5,
+        "errors_count": 2,
+        "exercise_type": "squat",
+        "id": "60ca6e83-7cbf-5b58-b3bf-5acf5f1aa67a",
+        "reps": 27,
+        "sets": 3,
+        "timestamp": "2026-10-06T13:14:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "moderate",
+        "calories_burned": 5.2,
+        "duration_sec": 47.0,
+        "errors_count": 1,
+        "exercise_type": "pushup",
+        "id": "14550723-7248-5788-9258-0c46c13adeab",
+        "reps": 15,
+        "sets": 3,
+        "timestamp": "2026-10-06T13:34:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "light",
+        "calories_burned": 8.5,
+        "duration_sec": 120.3,
+        "errors_count": 1,
+        "exercise_type": "squat",
+        "id": "263a730a-5496-5e3a-80ad-2b81704a13e9",
+        "reps": 22,
+        "sets": 2,
+        "timestamp": "2026-10-08T13:13:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "moderate",
+        "calories_burned": 8.8,
+        "duration_sec": 79.0,
+        "errors_count": 0,
+        "exercise_type": "pushup",
+        "id": "9a37e9c6-543a-5748-bf56-9b27e1a72fb1",
+        "reps": 21,
+        "sets": 3,
+        "timestamp": "2026-10-08T13:32:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "moderate",
+        "calories_burned": 12.9,
+        "duration_sec": 128.0,
+        "errors_count": 4,
+        "exercise_type": "squat",
+        "id": "5421d37b-3ad3-5847-b0a2-5f13b78b3ab8",
+        "reps": 36,
+        "sets": 3,
+        "timestamp": "2026-10-09T13:11:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "moderate",
+        "calories_burned": 4.3,
+        "duration_sec": 39.2,
+        "errors_count": 0,
+        "exercise_type": "pushup",
+        "id": "bf78bfea-cb13-5aab-9947-48702789af37",
+        "reps": 12,
+        "sets": 2,
+        "timestamp": "2026-10-09T13:34:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "light",
+        "calories_burned": 11.9,
+        "duration_sec": 169.1,
+        "errors_count": 2,
+        "exercise_type": "squat",
+        "id": "d1ec6c5d-cffa-58ff-bdb0-5fdc36ffe59a",
+        "reps": 30,
+        "sets": 3,
+        "timestamp": "2026-10-11T13:10:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "moderate",
+        "calories_burned": 6.0,
+        "duration_sec": 53.7,
+        "errors_count": 0,
+        "exercise_type": "pushup",
+        "id": "5bc03167-d685-5e52-856c-06c86a013aa1",
+        "reps": 14,
+        "sets": 2,
+        "timestamp": "2026-10-11T13:34:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "light",
+        "calories_burned": 8.5,
+        "duration_sec": 120.4,
+        "errors_count": 0,
+        "exercise_type": "squat",
+        "id": "2b6c0aa7-a19c-5d1d-a6d9-c0227d24a246",
+        "reps": 22,
+        "sets": 2,
+        "timestamp": "2026-10-13T13:12:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "moderate",
+        "calories_burned": 6.9,
+        "duration_sec": 62.0,
+        "errors_count": 1,
+        "exercise_type": "pushup",
+        "id": "64425b1f-82fb-5fbd-9c4a-e11a990aa00c",
+        "reps": 16,
+        "sets": 2,
+        "timestamp": "2026-10-13T13:32:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "light",
+        "calories_burned": 15.4,
+        "duration_sec": 218.1,
+        "errors_count": 4,
+        "exercise_type": "squat",
+        "id": "47507b42-6308-55be-a054-6f47f65fae51",
+        "reps": 42,
+        "sets": 3,
+        "timestamp": "2026-10-15T13:11:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "moderate",
+        "calories_burned": 12.1,
+        "duration_sec": 108.8,
+        "errors_count": 1,
+        "exercise_type": "pushup",
+        "id": "c295094f-76a4-5621-8d1c-9ea5cfb7686a",
+        "reps": 24,
+        "sets": 3,
+        "timestamp": "2026-10-15T13:31:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "moderate",
+        "calories_burned": 18.4,
+        "duration_sec": 182.5,
+        "errors_count": 2,
+        "exercise_type": "squat",
+        "id": "943f2e84-d0a4-5614-ab4a-1c3a39debc5a",
+        "reps": 39,
+        "sets": 3,
+        "timestamp": "2026-10-16T13:11:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "moderate",
+        "calories_burned": 12.7,
+        "duration_sec": 114.3,
+        "errors_count": 3,
+        "exercise_type": "pushup",
+        "id": "7884402a-e44a-5907-bc32-1c6cf8fd4faa",
+        "reps": 27,
+        "sets": 3,
+        "timestamp": "2026-10-16T13:34:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "light",
+        "calories_burned": 10.3,
+        "duration_sec": 146.4,
+        "errors_count": 3,
+        "exercise_type": "squat",
+        "id": "a81161b6-69b6-508e-8658-ca9fff107432",
+        "reps": 28,
+        "sets": 2,
+        "timestamp": "2026-10-18T13:13:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "moderate",
+        "calories_burned": 9.2,
+        "duration_sec": 83.0,
+        "errors_count": 1,
+        "exercise_type": "pushup",
+        "id": "ea5bdbc4-f3d4-5af9-ad1d-a59824fabfb1",
+        "reps": 18,
+        "sets": 2,
+        "timestamp": "2026-10-18T13:32:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "moderate",
+        "calories_burned": 14.5,
+        "duration_sec": 143.9,
+        "errors_count": 1,
+        "exercise_type": "squat",
+        "id": "a1ebc578-7d23-5397-8093-b5c6d916a7c9",
+        "reps": 42,
+        "sets": 3,
+        "timestamp": "2026-10-20T13:11:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "moderate",
+        "calories_burned": 9.5,
+        "duration_sec": 85.4,
+        "errors_count": 1,
+        "exercise_type": "pushup",
+        "id": "f3ff1645-d220-5e36-ba7e-1709c6cb95ee",
+        "reps": 27,
+        "sets": 3,
+        "timestamp": "2026-10-20T13:32:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "moderate",
+        "calories_burned": 13.3,
+        "duration_sec": 131.9,
+        "errors_count": 3,
+        "exercise_type": "squat",
+        "id": "b60edf93-f936-54a8-a833-f8cb3faf7b6f",
+        "reps": 33,
+        "sets": 3,
+        "timestamp": "2026-10-22T13:12:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "moderate",
+        "calories_burned": 6.7,
+        "duration_sec": 60.3,
+        "errors_count": 0,
+        "exercise_type": "pushup",
+        "id": "247aefd1-5e02-52b9-9a21-d8ac761ddda1",
+        "reps": 18,
+        "sets": 3,
+        "timestamp": "2026-10-22T13:30:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "light",
+        "calories_burned": 16.9,
+        "duration_sec": 240.2,
+        "errors_count": 2,
+        "exercise_type": "squat",
+        "id": "57523c11-0eea-5709-a44c-45bc44c824ff",
+        "reps": 45,
+        "sets": 3,
+        "timestamp": "2026-10-23T13:10:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "moderate",
+        "calories_burned": 10.7,
+        "duration_sec": 96.7,
+        "errors_count": 3,
+        "exercise_type": "pushup",
+        "id": "cf6d39a8-4e68-5146-a3de-4582446fd6f1",
+        "reps": 30,
+        "sets": 3,
+        "timestamp": "2026-10-23T13:31:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "moderate",
+        "calories_burned": 16.5,
+        "duration_sec": 164.3,
+        "errors_count": 1,
+        "exercise_type": "squat",
+        "id": "29ea5497-7f18-5de4-b193-c7586fc56221",
+        "reps": 42,
+        "sets": 3,
+        "timestamp": "2026-10-25T13:13:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "moderate",
+        "calories_burned": 9.2,
+        "duration_sec": 83.0,
+        "errors_count": 2,
+        "exercise_type": "pushup",
+        "id": "410067f0-b165-51ef-ac9a-af7aed3ae41e",
+        "reps": 21,
+        "sets": 3,
+        "timestamp": "2026-10-25T13:30:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "light",
+        "calories_burned": 15.1,
+        "duration_sec": 214.9,
+        "errors_count": 1,
+        "exercise_type": "squat",
+        "id": "5bd860b2-2606-5e44-b700-301e3d664feb",
+        "reps": 39,
+        "sets": 3,
+        "timestamp": "2026-10-27T13:10:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "moderate",
+        "calories_burned": 9.3,
+        "duration_sec": 84.0,
+        "errors_count": 2,
+        "exercise_type": "pushup",
+        "id": "d2f1dfe9-2c05-5f4d-907d-473fac0450e0",
+        "reps": 18,
+        "sets": 2,
+        "timestamp": "2026-10-27T13:34:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "moderate",
+        "calories_burned": 9.2,
+        "duration_sec": 91.7,
+        "errors_count": 1,
+        "exercise_type": "squat",
+        "id": "190f2a81-df8a-5e22-987d-b094db8f0c9e",
+        "reps": 24,
+        "sets": 2,
+        "timestamp": "2026-10-29T13:11:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "light",
+        "calories_burned": 5.6,
+        "duration_sec": 73.4,
+        "errors_count": 0,
+        "exercise_type": "pushup",
+        "id": "3ce10cf1-5256-5ce7-9249-a4b8ac12f5cb",
+        "reps": 14,
+        "sets": 2,
+        "timestamp": "2026-10-29T13:33:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "moderate",
+        "calories_burned": 14.3,
+        "duration_sec": 142.2,
+        "errors_count": 1,
+        "exercise_type": "squat",
+        "id": "dca12e80-7dc0-5f14-b706-bd901ccce68c",
+        "reps": 42,
+        "sets": 3,
+        "timestamp": "2026-10-30T13:13:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "moderate",
+        "calories_burned": 7.2,
+        "duration_sec": 65.1,
+        "errors_count": 0,
+        "exercise_type": "pushup",
+        "id": "2051cdec-5727-5e1f-80f1-34701129a257",
+        "reps": 14,
+        "sets": 2,
+        "timestamp": "2026-10-30T13:30:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "moderate",
+        "calories_burned": 14.0,
+        "duration_sec": 140.0,
+        "errors_count": 1,
+        "exercise_type": "squat",
+        "id": "1dd9dafb-1d0e-55a9-b5c3-3a04ffe9868f",
+        "reps": 42,
+        "sets": 3,
+        "timestamp": "2026-11-01T13:10:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "moderate",
+        "calories_burned": 5.7,
+        "duration_sec": 51.7,
+        "errors_count": 0,
+        "exercise_type": "pushup",
+        "id": "dda4a188-2265-5274-a8db-5ff0f8fecbaf",
+        "reps": 12,
+        "sets": 2,
+        "timestamp": "2026-11-01T13:30:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "moderate",
+        "calories_burned": 17.8,
+        "duration_sec": 177.8,
+        "errors_count": 1,
+        "exercise_type": "squat",
+        "id": "63032e67-66a9-5429-8c48-b4688893fc0c",
+        "reps": 42,
+        "sets": 3,
+        "timestamp": "2026-11-03T13:14:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "moderate",
+        "calories_burned": 10.3,
+        "duration_sec": 93.0,
+        "errors_count": 2,
+        "exercise_type": "pushup",
+        "id": "f3a6bca8-9113-567c-8892-95c89642d170",
+        "reps": 20,
+        "sets": 2,
+        "timestamp": "2026-11-03T13:32:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "light",
+        "calories_burned": 16.3,
+        "duration_sec": 232.4,
+        "errors_count": 0,
+        "exercise_type": "squat",
+        "id": "980c5335-91b6-51b0-992f-bde3dca522a8",
+        "reps": 42,
+        "sets": 3,
+        "timestamp": "2026-11-05T13:14:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "primary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "moderate",
+        "calories_burned": 8.1,
+        "duration_sec": 73.0,
+        "errors_count": 1,
+        "exercise_type": "pushup",
+        "id": "a4b2a38a-8ada-57a6-895f-1ed702fa2346",
+        "reps": 18,
+        "sets": 3,
+        "timestamp": "2026-11-05T13:30:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "secondary",
+      "table": "body_measurements",
+      "values": {
+        "body_fat_mass_kg": 16.0,
+        "body_fat_pct": 24.5,
+        "created_at": "2026-10-09T12:05:00+08:00",
+        "height_cm": 168.0,
+        "id": "84806ed8-3366-5415-ac1d-e78c04029da6",
+        "legacy_age": 26,
+        "legacy_gender": "male",
+        "measured_at": "2026-10-09T12:00:00+08:00",
+        "skeletal_muscle_mass_kg": 25.7,
+        "source": "inbody",
+        "source_label": "Synthetic demo InBody",
+        "total_body_water_kg": 36.1,
+        "updated_at": "2026-10-09T12:05:00+08:00",
+        "visceral_fat_level": 6,
+        "weight_kg": 65.5
+      }
+    },
+    {
+      "owner_ref": "secondary",
+      "table": "body_measurements",
+      "values": {
+        "body_fat_mass_kg": 16.1,
+        "body_fat_pct": 24.6,
+        "created_at": "2026-10-16T12:05:00+08:00",
+        "height_cm": 168.0,
+        "id": "de6ae3a6-8a45-5ef3-84c0-037745070d14",
+        "legacy_age": null,
+        "legacy_gender": null,
+        "measured_at": "2026-10-16T12:00:00+08:00",
+        "skeletal_muscle_mass_kg": 25.8,
+        "source": "manual",
+        "source_label": "Synthetic demo manual",
+        "total_body_water_kg": 36.1,
+        "updated_at": "2026-10-16T12:05:00+08:00",
+        "visceral_fat_level": 6,
+        "weight_kg": 65.6
+      }
+    },
+    {
+      "owner_ref": "secondary",
+      "table": "body_measurements",
+      "values": {
+        "body_fat_mass_kg": 15.8,
+        "body_fat_pct": 24.2,
+        "created_at": "2026-10-23T12:05:00+08:00",
+        "height_cm": 168.0,
+        "id": "7cd53440-e3f8-55b5-af47-71e830bec155",
+        "legacy_age": null,
+        "legacy_gender": null,
+        "measured_at": "2026-10-23T12:00:00+08:00",
+        "skeletal_muscle_mass_kg": 25.8,
+        "source": "manual",
+        "source_label": "Synthetic demo manual",
+        "total_body_water_kg": 36.1,
+        "updated_at": "2026-10-23T12:05:00+08:00",
+        "visceral_fat_level": 6,
+        "weight_kg": 65.2
+      }
+    },
+    {
+      "owner_ref": "secondary",
+      "table": "body_measurements",
+      "values": {
+        "body_fat_mass_kg": 15.6,
+        "body_fat_pct": 24.0,
+        "created_at": "2026-11-05T12:05:00+08:00",
+        "height_cm": 168.0,
+        "id": "68a2b54b-7d50-5fda-8c5e-abd0eefedcbd",
+        "legacy_age": 26,
+        "legacy_gender": "male",
+        "measured_at": "2026-11-05T12:00:00+08:00",
+        "skeletal_muscle_mass_kg": 26.0,
+        "source": "inbody",
+        "source_label": "Synthetic demo InBody",
+        "total_body_water_kg": 36.1,
+        "updated_at": "2026-11-05T12:05:00+08:00",
+        "visceral_fat_level": 6,
+        "weight_kg": 65.0
+      }
+    },
+    {
+      "owner_ref": "secondary",
+      "table": "body_profiles",
+      "values": {
+        "height_cm": 168.0,
+        "updated_at": "2026-11-05T12:05:00+08:00",
+        "weight_kg": 65.0
+      }
+    },
+    {
+      "owner_ref": "secondary",
+      "table": "inbody_profiles",
+      "values": {
+        "age": 26,
+        "body_fat_mass_kg": 15.6,
+        "body_fat_pct": 24.0,
+        "gender": "male",
+        "height_cm": 168.0,
+        "measured_at": "2026-11-05T12:00:00+08:00",
+        "skeletal_muscle_mass_kg": 26.0,
+        "total_body_water_kg": 36.1,
+        "visceral_fat_level": 6,
+        "weight_kg": 65.0
+      }
+    },
+    {
+      "owner_ref": "secondary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "light",
+        "calories_burned": 9.4,
+        "duration_sec": 147.7,
+        "errors_count": 0,
+        "exercise_type": "squat",
+        "id": "1d383775-fc04-5031-9f58-9806469ab769",
+        "reps": 27,
+        "sets": 3,
+        "timestamp": "2026-10-10T13:13:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "secondary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "light",
+        "calories_burned": 6.6,
+        "duration_sec": 95.1,
+        "errors_count": 2,
+        "exercise_type": "pushup",
+        "id": "6cee162c-692b-5a41-93ef-64625fd3a47a",
+        "reps": 18,
+        "sets": 3,
+        "timestamp": "2026-10-10T13:34:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "secondary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "light",
+        "calories_burned": 7.9,
+        "duration_sec": 124.6,
+        "errors_count": 1,
+        "exercise_type": "squat",
+        "id": "4410df01-4f2d-53e1-b675-0f7e375ea281",
+        "reps": 24,
+        "sets": 3,
+        "timestamp": "2026-10-12T13:13:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "secondary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "light",
+        "calories_burned": 3.5,
+        "duration_sec": 51.0,
+        "errors_count": 1,
+        "exercise_type": "pushup",
+        "id": "1a9661d9-3ead-5b0a-9fa8-66315f69e107",
+        "reps": 9,
+        "sets": 3,
+        "timestamp": "2026-10-12T13:33:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "secondary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "light",
+        "calories_burned": 8.9,
+        "duration_sec": 139.0,
+        "errors_count": 0,
+        "exercise_type": "squat",
+        "id": "b53c742c-284f-50b2-b553-9c60c70fc3d1",
+        "reps": 27,
+        "sets": 3,
+        "timestamp": "2026-10-15T13:12:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "secondary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "light",
+        "calories_burned": 4.4,
+        "duration_sec": 63.2,
+        "errors_count": 0,
+        "exercise_type": "pushup",
+        "id": "117d5777-9ef4-523c-a4fe-82627726aa49",
+        "reps": 12,
+        "sets": 3,
+        "timestamp": "2026-10-15T13:34:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "secondary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "moderate",
+        "calories_burned": 10.0,
+        "duration_sec": 110.3,
+        "errors_count": 1,
+        "exercise_type": "squat",
+        "id": "9d154e8a-262f-5df5-ad83-5d30b623b47d",
+        "reps": 27,
+        "sets": 3,
+        "timestamp": "2026-10-17T13:11:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "secondary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "moderate",
+        "calories_burned": 4.5,
+        "duration_sec": 45.0,
+        "errors_count": 1,
+        "exercise_type": "pushup",
+        "id": "d86f91a3-efb4-5f33-a493-05cb5991ec47",
+        "reps": 12,
+        "sets": 3,
+        "timestamp": "2026-10-17T13:32:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "secondary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "moderate",
+        "calories_burned": 11.8,
+        "duration_sec": 129.0,
+        "errors_count": 1,
+        "exercise_type": "squat",
+        "id": "41244c46-4c9a-5f7c-ae2f-8c0f8cc99b72",
+        "reps": 27,
+        "sets": 3,
+        "timestamp": "2026-10-19T13:14:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "secondary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "moderate",
+        "calories_burned": 5.4,
+        "duration_sec": 53.8,
+        "errors_count": 0,
+        "exercise_type": "pushup",
+        "id": "9b1b8908-47fa-5db3-b583-c097feff311b",
+        "reps": 12,
+        "sets": 2,
+        "timestamp": "2026-10-19T13:30:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "secondary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "moderate",
+        "calories_burned": 5.6,
+        "duration_sec": 61.8,
+        "errors_count": 0,
+        "exercise_type": "squat",
+        "id": "b90c76d3-9dab-5f1f-9a99-b61eb61fff00",
+        "reps": 16,
+        "sets": 2,
+        "timestamp": "2026-10-22T13:14:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "secondary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "moderate",
+        "calories_burned": 5.6,
+        "duration_sec": 55.8,
+        "errors_count": 2,
+        "exercise_type": "pushup",
+        "id": "ba4288d2-bf5d-5789-b4a3-5f025a775098",
+        "reps": 18,
+        "sets": 3,
+        "timestamp": "2026-10-22T13:30:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "secondary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "moderate",
+        "calories_burned": 10.1,
+        "duration_sec": 111.8,
+        "errors_count": 0,
+        "exercise_type": "squat",
+        "id": "52ba342e-2315-58f3-972d-eccb945d7dab",
+        "reps": 33,
+        "sets": 3,
+        "timestamp": "2026-10-24T13:10:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "secondary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "moderate",
+        "calories_burned": 9.6,
+        "duration_sec": 96.1,
+        "errors_count": 2,
+        "exercise_type": "pushup",
+        "id": "e67a0c0c-4228-5a1e-b8d9-aa58b9070be9",
+        "reps": 24,
+        "sets": 3,
+        "timestamp": "2026-10-24T13:33:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "secondary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "light",
+        "calories_burned": 9.3,
+        "duration_sec": 146.4,
+        "errors_count": 1,
+        "exercise_type": "squat",
+        "id": "8f1f7b1f-1c29-560a-a6c7-28f0ca17d76d",
+        "reps": 26,
+        "sets": 2,
+        "timestamp": "2026-10-26T13:13:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "secondary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "light",
+        "calories_burned": 5.3,
+        "duration_sec": 77.1,
+        "errors_count": 0,
+        "exercise_type": "pushup",
+        "id": "8e33d5fc-994d-5d04-a58b-f29f81d09332",
+        "reps": 15,
+        "sets": 3,
+        "timestamp": "2026-10-26T13:31:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "secondary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "moderate",
+        "calories_burned": 11.4,
+        "duration_sec": 125.9,
+        "errors_count": 0,
+        "exercise_type": "squat",
+        "id": "980cd7fe-9f61-520e-abd6-b2d88915418e",
+        "reps": 33,
+        "sets": 3,
+        "timestamp": "2026-10-29T13:12:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "secondary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "moderate",
+        "calories_burned": 6.5,
+        "duration_sec": 64.8,
+        "errors_count": 0,
+        "exercise_type": "pushup",
+        "id": "48a1859d-e5cf-5884-8d90-6be36bf04fb9",
+        "reps": 16,
+        "sets": 2,
+        "timestamp": "2026-10-29T13:30:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "secondary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "moderate",
+        "calories_burned": 12.4,
+        "duration_sec": 137.2,
+        "errors_count": 2,
+        "exercise_type": "squat",
+        "id": "d2a5d092-40b7-54b9-85fc-e58e7bba8fba",
+        "reps": 30,
+        "sets": 3,
+        "timestamp": "2026-10-31T13:13:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "secondary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "moderate",
+        "calories_burned": 5.5,
+        "duration_sec": 55.2,
+        "errors_count": 0,
+        "exercise_type": "pushup",
+        "id": "ddada073-f451-5757-b471-ff423038f99b",
+        "reps": 18,
+        "sets": 3,
+        "timestamp": "2026-10-31T13:34:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "secondary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "moderate",
+        "calories_burned": 10.9,
+        "duration_sec": 120.4,
+        "errors_count": 1,
+        "exercise_type": "squat",
+        "id": "e5425bc1-4d19-5cef-85de-95f0f045b2cb",
+        "reps": 33,
+        "sets": 3,
+        "timestamp": "2026-11-02T13:14:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "secondary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "moderate",
+        "calories_burned": 5.7,
+        "duration_sec": 57.2,
+        "errors_count": 0,
+        "exercise_type": "pushup",
+        "id": "fd655109-1267-5ee2-b573-7b1b01f63449",
+        "reps": 15,
+        "sets": 3,
+        "timestamp": "2026-11-02T13:31:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "secondary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "moderate",
+        "calories_burned": 12.1,
+        "duration_sec": 134.3,
+        "errors_count": 1,
+        "exercise_type": "squat",
+        "id": "596c8e35-4914-5f2e-b029-0b29491159cb",
+        "reps": 36,
+        "sets": 3,
+        "timestamp": "2026-11-05T13:10:00+08:00"
+      }
+    },
+    {
+      "owner_ref": "secondary",
+      "table": "workout_records",
+      "values": {
+        "avg_intensity": "moderate",
+        "calories_burned": 5.7,
+        "duration_sec": 57.2,
+        "errors_count": 1,
+        "exercise_type": "pushup",
+        "id": "b28408d0-fc78-5db1-95c1-dd69dd3f54b4",
+        "reps": 16,
+        "sets": 2,
+        "timestamp": "2026-11-05T13:31:00+08:00"
+      }
+    }
+  ],
+  "scenarios": {
+    "cross_user": {
+      "actor_ref": "secondary",
+      "get_status": 404,
+      "measurement_id": "449e31f7-72ad-5497-9d2d-afdd35bec940",
+      "patch_status": 404,
+      "target_owner_ref": "primary",
+      "workouts": "actor-owned only"
+    },
+    "empty": {
+      "expected_state": "unknown",
+      "inbody_status": 404,
+      "label": "SYNTHETIC DEMO DATA — fictional, not camera or clinical measurements",
+      "owner_ref": "empty-scenario-only",
+      "rows": []
+    },
+    "pk": [
+      {
+        "countdown_seconds": 10,
+        "duration_seconds": 60,
+        "exercise_type": "squat",
+        "expected_results": [
+          "win",
+          "lose"
+        ],
+        "label": "SYNTHETIC DEMO DATA — fictional, not camera or clinical measurements",
+        "negative_cases": [
+          "duplicate-user",
+          "exercise-mismatch",
+          "score-jump",
+          "late-score",
+          "disconnect",
+          "unauthenticated"
+        ],
+        "players": [
+          "primary",
+          "secondary"
+        ],
+        "ready": [
+          true,
+          true
+        ],
+        "room": "1357",
+        "score_updates": {
+          "primary": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+          ],
+          "secondary": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        "storage": "memory-only"
+      },
+      {
+        "countdown_seconds": 10,
+        "duration_seconds": 60,
+        "exercise_type": "pushup",
+        "expected_results": [
+          "draw",
+          "draw"
+        ],
+        "label": "SYNTHETIC DEMO DATA — fictional, not camera or clinical measurements",
+        "negative_cases": [
+          "duplicate-user",
+          "exercise-mismatch",
+          "score-jump",
+          "late-score",
+          "disconnect",
+          "unauthenticated"
+        ],
+        "players": [
+          "primary",
+          "secondary"
+        ],
+        "ready": [
+          true,
+          true
+        ],
+        "room": "2468",
+        "score_updates": {
+          "primary": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "secondary": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        "storage": "memory-only"
+      }
+    ]
+  },
+  "seed": 20261105,
+  "synthetic": true,
+  "timezone": "Asia/Taipei",
+  "window": {
+    "days": 56,
+    "end": "2026-11-05",
+    "start": "2026-09-11"
+  }
+}

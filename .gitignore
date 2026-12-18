@@ -152,6 +152,7 @@ activemq-data/
 
 # Environments
 .env
+/.demo-config/
 .envrc
 .venv
 env/
@@ -217,3 +218,21 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Private launcher state, database exports and local configuration
+.env
+.env.*
+!.env.sample
+!.env.production.example
+*.log
+*.dump
+*.partial
+*.token
+*.pw
+*.key
+*.pem
+*.db
+*.sqlite*
+keys.json
+pgdata/
+personai-runtime/

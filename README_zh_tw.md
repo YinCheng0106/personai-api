@@ -1,5 +1,9 @@
 # PersonAI API
 
+**畢業專題已於 2026 年 12 月完成，停止維護。** 線上展示、登入及公開 API 已永久退役。請參閱[作品介紹](https://personai-site.vercel.app)與[本機重現步驟及限制](https://github.com/YinCheng0106/personai-web/blob/main/docs/FINAL.md)。下方部署說明僅供歷史查考。
+
+僅在新的本機資料庫執行 Alembic。請從 `.env.sample` 設定本機連線、issuer、audience、JWKS 與 CORS。姿勢提示受相機視角及遮擋影響，無真人準確率保證。雙人房間依賴單一程序，斷線須重開。
+
 AI 智慧健身教練後端服務 — 即時生物力學分析、動作計數與姿勢錯誤偵測。
 
 前端（Next.js）透過 MediaPipe 進行姿態偵測，將 33 個人體關鍵點座標經 WebSocket 傳送至後端；後端專注於 **角度計算**、**FSM 狀態機判定**、**姿勢錯誤偵測** 與 **即時卡路里精算**，實現前後端職責分離的輕量化架構。

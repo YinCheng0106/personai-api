@@ -1,0 +1,12 @@
+{
+  "api_schema": "public",
+  "auth_ddl_sha256": "49d89b5e28296f096f7f770e6b62cf5c824cc89badfd523943e741d7ab8a790c",
+  "auth_schema": "personai_auth",
+  "database": "personai_demo_release",
+  "host": "127.0.0.1",
+  "migration_head": "0004",
+  "port": 55433,
+  "postgres_version": "17.11",
+  "profile": "demo-local",
+  "system_identifier": "7704493845288903069"
+}
